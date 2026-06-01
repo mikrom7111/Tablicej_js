@@ -1,0 +1,14 @@
+1. Tablice jednowymiarowe:
+- Lista zakupów lub spis towarów w magazynie.
+- Oceny cząstkowe pojedynczego ucznia z wybranego przedmiotu.
+- Seria pomiarów temperatury rejestrowana co godzinę w ciągu doby.
+
+2. Tablice wielwymiarowe:
+- Plansza do gry w szachy lub kółko i krzyżyk (tablica dwuwymiarowa 2D).
+- Harmonogram lekcji w szkole (dni tygodnia x godziny lekcyjne).
+- Cyfrowa mapa pikseli obrazu (współrzędne X, Y oraz wartość koloru).
+
+3. Tablice asocjacyjne:
+- Słownik pojęć, gdzie kluczem jest słowo obce, a wartością jego tłumaczenie.
+- Profil użytkownika w bazie danych (klucze tekstowe: 'imie', 'nazwisko', 'email').
+- Katalog ustawień konfiguracyjnych (klucz: nazwa zmiennej, wartość: przypisana opcja).
